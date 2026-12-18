@@ -20,7 +20,7 @@
   "author": "Joshua Gleitze",
   "license": "MIT",
   "devDependencies": {
-    "@types/which": "3.0.4",
+    "@types/which": "3.0.5",
     "npm-run-all2": "9.1.0",
     "prettier": "3.10.3",
     "renovate": "45.28.5",
