@@ -23,7 +23,7 @@
     "@types/which": "3.0.5",
     "npm-run-all2": "9.1.0",
     "prettier": "3.10.3",
-    "renovate": "45.44.5",
+    "renovate": "45.49.7",
     "typescript": "7.1.2",
     "vitest": "5.1.2",
     "which": "7.0.0"
